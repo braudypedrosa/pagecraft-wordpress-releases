@@ -1,8 +1,8 @@
-Pagecraft WordPress 0.2.24
+Pagecraft WordPress 0.2.25
 
-Display conditions
+Headers and footers
 
-- Each rule in the Display conditions dialog now has a search button. It opens a search field under the rule that looks up pages, posts and terms by title or name, and a picked result joins that rule's list, selected. Until now a rule could only point at what its list offered: the 100 most recently changed posts and pages across all content types, so on a site with a busy blog an older page could not be chosen at all.
-- The search follows the same rules as the list: nothing from the Trash, page templates find pages only, and it answers only someone who may edit the template. It shows up to 20 results and says so when there are more.
+- A page set to "Display none" in the box "Pagecraft header and footer" now shows no header or no footer. Until now visitors got the theme's own plain header (the site title and the primary menu) or footer (the year and the site title) in place of the Pagecraft one.
+- The header and the footer are set separately, and the skip link stays. A site with no Pagecraft header or footer keeps the theme's plain ones.
 
 Release validation requires hosted WordPress desktop/mobile acceptance for the packaged artifacts; local fixture and CI testing alone do not certify production hosting.
