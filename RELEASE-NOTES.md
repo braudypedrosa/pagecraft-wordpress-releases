@@ -1,7 +1,8 @@
-Pagecraft WordPress 0.2.23
+Pagecraft WordPress 0.2.24
 
-Theme Builder list
+Display conditions
 
-- A template whose display rule points at a page in the Trash now says so on the Theme Builder list, in both the table and the visual view: "(In Trash) Page: Title", or "Except (In Trash) Page: Title" for an excluded rule. Until now only the Display conditions dialog showed the hint, so the list gave no reason why such a template appeared nowhere.
+- Each rule in the Display conditions dialog now has a search button. It opens a search field under the rule that looks up pages, posts and terms by title or name, and a picked result joins that rule's list, selected. Until now a rule could only point at what its list offered: the 100 most recently changed posts and pages across all content types, so on a site with a busy blog an older page could not be chosen at all.
+- The search follows the same rules as the list: nothing from the Trash, page templates find pages only, and it answers only someone who may edit the template. It shows up to 20 results and says so when there are more.
 
 Release validation requires hosted WordPress desktop/mobile acceptance for the packaged artifacts; local fixture and CI testing alone do not certify production hosting.
