@@ -1,8 +1,8 @@
-Pagecraft WordPress 0.2.30
+Pagecraft WordPress 0.2.31
 
-Short pages, signed in
+Header menu on a phone
 
-- Signed in, a page shorter than the window, such as the 404 page or a short archive, no longer scrolls by the height of the WordPress toolbar. The page now leaves room for the toolbar and ends at the bottom of the window.
-- A signed-out visitor sees no change. A page higher than the window looks as before.
+- On a window narrower than 768 px, the open header menu no longer covers the header on a Pagecraft page whose header is set to "Float over hero". The menu now opens under the header, the menu button stays in view and a second tap on it closes the menu. Until now the menu opened at the top of the window, over the header, and a second tap on the button's place opened the menu's first link.
+- Wider windows look as before, and so do pages that are not Pagecraft pages.
 
 Release validation requires hosted WordPress desktop/mobile acceptance for the packaged artifacts; local fixture and CI testing alone do not certify production hosting.
